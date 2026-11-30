@@ -52,13 +52,25 @@ Notları bilgisayarda kalıcı olarak saklayan bir Windows Forms not defteri uyg
 
 ## Ekran Görüntüleri
 
-![Not listesi ve not düzenleme ekranı](screenshots/ekran1.png)
+![Uygulamanın ilk açılışı](screenshots/ekran1.png)
 
-*Not listesi, arama/kategori filtresi ve not düzenleme ekranı*
+*İlk açılış: kayıt dosyası henüz yokken uygulama boş listeyle başlar ve durum çubuğunda bilgi verir (hata yönetimi)*
 
-![Notun TXT olarak dışa aktarılması](screenshots/ekran2.png)
+![Not listesi ve not düzenleme](screenshots/ekran2.png)
 
-*Bir notun düz metin (.txt) olarak dışa aktarılması*
+*Kaydedilmiş not listede (kategori ve düzenleme tarihiyle) görünürken yeni bir not yazılıyor*
+
+![Dosya menüsü](screenshots/ekran3.png)
+
+*Dosya menüsü: notu kaydet/sil, JSON olarak kaydet/yükle ve seçili notu TXT olarak dışa aktarma*
+
+![Biçim menüsü](screenshots/ekran4.png)
+
+*Biçim menüsü: RichTextBox ile kalın, italik ve altı çizili biçimlendirme*
+
+![Ayarlar menüsü](screenshots/ekran5.png)
+
+*Ayarlar: her işlemden sonra otomatik kaydetme seçeneği*
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
